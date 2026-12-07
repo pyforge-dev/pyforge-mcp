@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Vendored from https://github.com/alessio1999xx-debug/depcooldown-lite v0.1.1 (MIT).
+# Vendored from https://github.com/pyforge-dev/depcooldown-lite v0.1.1 (MIT).
 # Sync from that repo; do not develop features here. The MCP wrapper lives in pyforge_mcp.py.
 
 """depcooldown-lite: flag pinned PyPI/npm dependencies released too recently.

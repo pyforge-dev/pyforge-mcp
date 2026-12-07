@@ -1,6 +1,6 @@
 # pyforge-mcp
 
-<!-- mcp-name: io.github.alessio1999xx-debug/pyforge-mcp -->
+<!-- mcp-name: io.github.pyforge-dev/pyforge-mcp -->
 
 Stdlib-only MCP server (stdio, JSON-RPC 2.0, Python 3.9+) that gives an AI coding agent two read-only audit tools:
 
@@ -11,9 +11,9 @@ Stdlib-only MCP server (stdio, JSON-RPC 2.0, Python 3.9+) that gives an AI codin
 
 Zero third-party dependencies. Paths the agent passes in must stay inside the folder you allow (`--root`).
 
-This is the **free lite** server. It wraps [depcooldown-lite](https://github.com/alessio1999xx-debug/depcooldown-lite) and [agentconfig-audit-lite](https://github.com/alessio1999xx-debug/agentconfig-audit-lite). KeyScope and the full lockfile / SARIF / offline-cache features are in the paid tools.
+This is the **free lite** server. It wraps [depcooldown-lite](https://github.com/pyforge-dev/depcooldown-lite) and [agentconfig-audit-lite](https://github.com/pyforge-dev/agentconfig-audit-lite). KeyScope and the full lockfile / SARIF / offline-cache features are in the paid tools.
 
-mcp-name: io.github.alessio1999xx-debug/pyforge-mcp
+mcp-name: io.github.pyforge-dev/pyforge-mcp
 
 ## Install
 
@@ -73,14 +73,14 @@ The DepCooldown checks in the test suite never hit the live registries. A stdio 
 
 ## Official MCP Registry
 
-`server.json` in this repository is ready for the [official MCP Registry](https://modelcontextprotocol.io/registry). The package README includes `mcp-name: io.github.alessio1999xx-debug/pyforge-mcp`, which the registry checks on PyPI. Publishing to the registry is a separate step after the package is on PyPI.
+`server.json` in this repository is ready for the [official MCP Registry](https://modelcontextprotocol.io/registry). The package README includes `mcp-name: io.github.pyforge-dev/pyforge-mcp`, which the registry checks on PyPI. Publishing to the registry is a separate step after the package is on PyPI.
 
 ## More free tools from the same author
 
-- [depcooldown-lite](https://github.com/alessio1999xx-debug/depcooldown-lite) — Fail CI when a pinned PyPI or npm package is newer than N days.
-- [agentconfig-audit-lite](https://github.com/alessio1999xx-debug/agentconfig-audit-lite) — Audit MCP config for secrets and unpinned runners.
-- [pthguard-lite](https://github.com/alessio1999xx-debug/pthguard-lite) — Scan a virtualenv for `.pth` startup backdoors.
-- [secenv-lite](https://github.com/alessio1999xx-debug/secenv-lite) — Find `.env` files committed to git or missing from `.gitignore`.
+- [depcooldown-lite](https://github.com/pyforge-dev/depcooldown-lite) — Fail CI when a pinned PyPI or npm package is newer than N days.
+- [agentconfig-audit-lite](https://github.com/pyforge-dev/agentconfig-audit-lite) — Audit MCP config for secrets and unpinned runners.
+- [pthguard-lite](https://github.com/pyforge-dev/pthguard-lite) — Scan a virtualenv for `.pth` startup backdoors.
+- [secenv-lite](https://github.com/pyforge-dev/secenv-lite) — Find `.env` files committed to git or missing from `.gitignore`.
 
 ## License
 

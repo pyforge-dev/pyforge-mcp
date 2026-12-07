@@ -39,8 +39,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/alessio1999xx-debug/pyforge-mcp"
-Repository = "https://github.com/alessio1999xx-debug/pyforge-mcp"
+Homepage = "https://github.com/pyforge-dev/pyforge-mcp"
+Repository = "https://github.com/pyforge-dev/pyforge-mcp"
 "All-Access Pass" = "https://py-forge.com/pass?utm_source=pypi&utm_medium=project_page&utm_campaign=pyforge-mcp"
 "DepCooldown (full)" = "https://py-forge.com/products/depcooldown-dependency-release-age-gate?utm_source=pypi&utm_medium=project_page&utm_campaign=pyforge-mcp"
 "AgentConfig Audit (full)" = "https://py-forge.com/products/agentconfig-audit-mcp-and-rules-scanner?utm_source=pypi&utm_medium=project_page&utm_campaign=pyforge-mcp"

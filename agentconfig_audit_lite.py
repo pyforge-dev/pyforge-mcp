@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Vendored from https://github.com/alessio1999xx-debug/agentconfig-audit-lite v0.1.1 (MIT).
+# Vendored from https://github.com/pyforge-dev/agentconfig-audit-lite v0.1.1 (MIT).
 # Sync from that repo; do not develop features here. The MCP wrapper lives in pyforge_mcp.py.
 
 """agentconfig-audit-lite: audit MCP configs and AI agent rule files in one project.
