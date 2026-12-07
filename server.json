@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.alessio1999xx-debug/pyforge-mcp",
+  "title": "PyForge MCP",
+  "description": "Stdlib MCP server: check fresh dependency pins and audit MCP configs (Python 3.9+).",
+  "repository": {
+    "url": "https://github.com/alessio1999xx-debug/pyforge-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "pyforge-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "PYFORGE_MCP_ROOTS",
+          "description": "os.pathsep-separated folders the agent may audit (default: the current directory).",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
