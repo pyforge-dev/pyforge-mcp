@@ -75,6 +75,12 @@ The DepCooldown checks in the test suite never hit the live registries. A stdio 
 
 `server.json` in this repository is ready for the [official MCP Registry](https://modelcontextprotocol.io/registry). The package README includes `mcp-name: io.github.pyforge-dev/pyforge-mcp`, which the registry checks on PyPI. Publishing to the registry is a separate step after the package is on PyPI.
 
+## Listed on Glama
+
+[![pyforge-dev/pyforge-mcp MCP server](https://glama.ai/mcp/servers/pyforge-dev/pyforge-mcp/badges/score.svg)](https://glama.ai/mcp/servers/pyforge-dev/pyforge-mcp)
+
+pyforge-mcp is listed on [Glama](https://glama.ai/mcp/servers/pyforge-dev/pyforge-mcp), where you can browse its tools, check its quality score and try it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## More free tools from the same author
 
 - [depcooldown-lite](https://github.com/pyforge-dev/depcooldown-lite) — Fail CI when a pinned PyPI or npm package is newer than N days.
